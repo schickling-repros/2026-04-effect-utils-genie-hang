@@ -1,0 +1,11 @@
+{
+  "name": "genie-hang-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "effect": "3.21.0",
+    "@effect/platform": "0.96.0",
+    "@effect/platform-node": "0.106.0"
+  }
+}
